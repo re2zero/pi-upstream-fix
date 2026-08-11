@@ -91,6 +91,7 @@ export function configureHttpDispatcher(timeoutMs: number = DEFAULT_HTTP_IDLE_TI
 				autoSelectFamilyAttemptTimeout: DEFAULT_AUTO_SELECT_FAMILY_ATTEMPT_TIMEOUT_MS,
 			},
 			headersTimeout: normalizedTimeoutMs,
+			maxHeaderSize: 131_072,
 			clientFactory: createUndiciClient,
 			factory: createUndiciOriginDispatcher,
 		}),
